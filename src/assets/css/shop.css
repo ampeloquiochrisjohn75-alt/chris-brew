@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-size: cover;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  width: 100%;
+  z-index: 1;
+}
+.menu-container {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  width: 100%;
+  margin-top: 18vh;
+  flex-wrap: wrap;
+}
+.menu-h1 {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  margin-top: 10vh;
+  width: 100%;
+  color: white;
+  font-size: 50px;
+}
+.card {
+  height: 50vh;
+  width: 40vh;
+  border-radius: 10px;
+  margin: 0 4vh;
+}
+.card-image img {
+  width: 100%;
+  height: 25vh;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.coffee-title {
+  display: flex;
+  justify-content: space-between;
+}
+.coffee-title h2 {
+  color: maroon;
+  margin-top: 1vh;
+  font-size: 25px;
+}
+.coffee-title h3 {
+  color: rgba(255, 255, 255, 0.685);
+  margin-top: 1vh;
+  font-size: 25px;
+}
+.card-body p {
+  color: rgba(255, 255, 255, 0.685);
+}
+.card-body button {
+  border-radius: 15px;
+  padding: 10px;
+  border: none;
+  margin-top: 10px;
+  background-color: rgba(128, 0, 0, 0.541);
+  color: white;
+}
+.card-body .add-to-cart {
+  background-color: #8b4513;
+  margin-left: 10px;
+}
+.clear-cart {
+  background: #eee;
+  border: none;
+  padding: 8px;
+}

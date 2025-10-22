@@ -1,0 +1,49 @@
+/* simplified copy of provided feedback.css */
+:root {
+  --bg: #f7f7f7;
+  --card: #fff;
+  --accent: #6b4c3b;
+  --muted: #666;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Segoe UI, Arial, sans-serif;
+  background: var(--bg);
+  color: #222;
+  margin: 0;
+  padding: 40px;
+}
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--card);
+  padding: 28px;
+  border-radius: 8px;
+}
+h1 {
+  color: var(--accent);
+}
+.lead {
+  color: var(--muted);
+}
+form .row {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+}
+input,
+textarea {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+.hidden {
+  display: none;
+}

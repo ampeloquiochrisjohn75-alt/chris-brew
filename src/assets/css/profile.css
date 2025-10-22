@@ -1,0 +1,11 @@
+/* profile placeholder styles */
+body {
+  background: #fafafa;
+}
+.profile-card {
+  max-width: 720px;
+  margin: 120px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+}

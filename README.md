@@ -68,3 +68,23 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Images and static uploads
+
+The app expects runtime image assets (site header, menu background, coffee images) to be available under the `public/uploads/` folder.
+
+Place your images here (examples):
+
+- `public/uploads/header.jpg`
+- `public/uploads/menubg.jpg`
+- `public/uploads/coffee1.jpg`
+- `public/uploads/coffee2.jpg`
+- `public/uploads/coffee3.jpg`
+
+When running `npm start`, the dev server serves `public/` at the web root so images are reachable at `/uploads/...`.
+
+If images are not showing:
+
+1. Open DevTools → Network and refresh, check for 404s for `/uploads/...`.
+2. Ensure the filenames match (case-sensitive on some systems).
+3. If you want images bundled at build time, move them into `src/assets/...` and update CSS/JS to import them.
